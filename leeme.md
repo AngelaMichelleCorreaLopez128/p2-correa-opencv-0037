@@ -2,6 +2,7 @@
 
 * **Angela Michelle Correa Lopez**
 * **Matrícula / Código:** 0037
+* ** NL = 14 **
 * **Personaje asignado:** Isaac Newton (`Newton0037.jpg`)
 * **Repositorio:** `p2-correa-opencv-0037`
 
